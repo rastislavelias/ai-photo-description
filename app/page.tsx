@@ -51,7 +51,7 @@ function Footer() {
         image and get an AI-generated description, focusing on file handling and
         API integration. The source code is available on{' '}
         <a
-          href="https://rastislavelias.github.io/ai-photo-description/"
+          href="https://github.com/rastislavelias/ai-photo-description"
           target="_blank"
           className="inline-flex items-center gap-1 hover:underline hover:underline-offset-2"
         >
